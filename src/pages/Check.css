@@ -1,0 +1,129 @@
+/* Add a background color for the whole checkout container */
+.background-colored {
+  background-color: #e6f7ff; /* or any color */
+  min-height: 85vh;
+  padding: 20px;
+
+  width: 100vw;       /* full viewport width */
+  margin: 0;          /* remove any default margin */
+  box-sizing: border-box; /* include padding in width */
+}
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+
+.checkout-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  margin-left: 150px;
+}
+
+.checkout-title {
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #ff4d4f;
+}
+
+.checkout-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.cart-summary {
+  flex: 1;
+  min-width: 300px;
+}
+
+.cart-summary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-summary li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-totals {
+  margin-top: 20px;
+  font-size: 1.1em;
+}
+
+.discount {
+  color: green;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+.cart-summary {
+  background-color: #ffe6eb; /* soft pink */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(255, 182, 193, 0.3); /* subtle shadow for nicer look */
+}
+
+.checkout-form {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.checkout-form input,
+.checkout-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.place-order-btn {
+  background-color: #ff4d4f;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.place-order-btn:hover {
+  background-color: #e04344;
+}
+
+.success-msg {
+  margin-top: 10px;
+  color: green;
+  font-weight: bold;
+}
+.card-payment-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0 20px;
+}
+
+.card-payment-fields label {
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.card-payment-fields input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
